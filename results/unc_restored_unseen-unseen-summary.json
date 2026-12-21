@@ -1,0 +1,27 @@
+{
+  "total_pass": 11,
+  "total_n": 12,
+  "by_family": {
+    "debug_patch": {
+      "pass": 3,
+      "total": 3
+    },
+    "ops_recovery": {
+      "pass": 3,
+      "total": 3
+    },
+    "sql_investigate": {
+      "pass": 3,
+      "total": 3
+    },
+    "planner_loop": {
+      "pass": 2,
+      "total": 3
+    }
+  },
+  "dup_reads": 5,
+  "invalid_calls": 0,
+  "turn_limits": 0,
+  "max_swap_mib": 0.0,
+  "max_pressure": 1
+}

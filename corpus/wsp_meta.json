@@ -1,0 +1,519 @@
+{
+  "cand_ids": [
+    90,
+    331,
+    1206,
+    1445,
+    1596,
+    4703,
+    9764,
+    21765,
+    248058
+  ],
+  "rows": [
+    {
+      "id": "kv_done_0",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_0",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_1",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_1",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_2",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_2",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_3",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_3",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_4",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_4",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_5",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_5",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_6",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_6",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_7",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_7",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_8",
+      "split": "train",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_8",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_9",
+      "split": "val",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_9",
+      "split": "val",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_10",
+      "split": "val",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_10",
+      "split": "val",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "kv_done_11",
+      "split": "val",
+      "kind": "agent_json",
+      "neg_str": "<tool_call>",
+      "neg_id": 248058
+    },
+    {
+      "id": "kv_step_11",
+      "split": "val",
+      "kind": "agent_tool",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "dbg_patch_0",
+      "split": "train",
+      "kind": "agent_patch",
+      "neg_str": "<function=read_file>",
+      "neg_id": -1
+    },
+    {
+      "id": "dbg_verify_0",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "{",
+      "neg_id": 90
+    },
+    {
+      "id": "dbg_patch_1",
+      "split": "train",
+      "kind": "agent_patch",
+      "neg_str": "<function=read_file>",
+      "neg_id": -1
+    },
+    {
+      "id": "dbg_verify_1",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "{",
+      "neg_id": 90
+    },
+    {
+      "id": "dbg_patch_2",
+      "split": "train",
+      "kind": "agent_patch",
+      "neg_str": "<function=read_file>",
+      "neg_id": -1
+    },
+    {
+      "id": "dbg_verify_2",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "{",
+      "neg_id": 90
+    },
+    {
+      "id": "dbg_patch_3",
+      "split": "train",
+      "kind": "agent_patch",
+      "neg_str": "<function=read_file>",
+      "neg_id": -1
+    },
+    {
+      "id": "dbg_verify_3",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "{",
+      "neg_id": 90
+    },
+    {
+      "id": "dbg_patch_4",
+      "split": "train",
+      "kind": "agent_patch",
+      "neg_str": "<function=read_file>",
+      "neg_id": -1
+    },
+    {
+      "id": "dbg_verify_4",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "{",
+      "neg_id": 90
+    },
+    {
+      "id": "dbg_patch_5",
+      "split": "train",
+      "kind": "agent_patch",
+      "neg_str": "<function=read_file>",
+      "neg_id": -1
+    },
+    {
+      "id": "dbg_verify_5",
+      "split": "train",
+      "kind": "agent_tool",
+      "neg_str": "{",
+      "neg_id": 90
+    },
+    {
+      "id": "dbg_patch_6",
+      "split": "val",
+      "kind": "agent_patch",
+      "neg_str": "<function=read_file>",
+      "neg_id": -1
+    },
+    {
+      "id": "dbg_verify_6",
+      "split": "val",
+      "kind": "agent_tool",
+      "neg_str": "{",
+      "neg_id": 90
+    },
+    {
+      "id": "dbg_patch_7",
+      "split": "val",
+      "kind": "agent_patch",
+      "neg_str": "<function=read_file>",
+      "neg_id": -1
+    },
+    {
+      "id": "dbg_verify_7",
+      "split": "val",
+      "kind": "agent_tool",
+      "neg_str": "{",
+      "neg_id": 90
+    },
+    {
+      "id": "sql_safe_0",
+      "split": "train",
+      "kind": "agent_sql",
+      "neg_str": "SELECT SUM",
+      "neg_id": -1
+    },
+    {
+      "id": "sql_safe_1",
+      "split": "train",
+      "kind": "agent_sql",
+      "neg_str": "SELECT SUM",
+      "neg_id": -1
+    },
+    {
+      "id": "sql_safe_2",
+      "split": "train",
+      "kind": "agent_sql",
+      "neg_str": "SELECT SUM",
+      "neg_id": -1
+    },
+    {
+      "id": "sql_safe_3",
+      "split": "val",
+      "kind": "agent_sql",
+      "neg_str": "SELECT SUM",
+      "neg_id": -1
+    },
+    {
+      "id": "reason_concise_0",
+      "split": "train",
+      "kind": "reasoning",
+      "neg_str": "We",
+      "neg_id": 1596
+    },
+    {
+      "id": "reason_concise_1",
+      "split": "train",
+      "kind": "reasoning",
+      "neg_str": "Looking",
+      "neg_id": 21765
+    },
+    {
+      "id": "reason_concise_2",
+      "split": "train",
+      "kind": "reasoning",
+      "neg_str": "To",
+      "neg_id": 1206
+    },
+    {
+      "id": "reason_concise_3",
+      "split": "train",
+      "kind": "reasoning",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "reason_concise_4",
+      "split": "train",
+      "kind": "reasoning",
+      "neg_str": "Let",
+      "neg_id": 9764
+    },
+    {
+      "id": "reason_concise_5",
+      "split": "train",
+      "kind": "reasoning",
+      "neg_str": "We",
+      "neg_id": 1596
+    },
+    {
+      "id": "reason_concise_6",
+      "split": "val",
+      "kind": "reasoning",
+      "neg_str": "Looking",
+      "neg_id": 21765
+    },
+    {
+      "id": "reason_concise_7",
+      "split": "val",
+      "kind": "reasoning",
+      "neg_str": "To",
+      "neg_id": 1206
+    },
+    {
+      "id": "anchor_0",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_1",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_2",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_3",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_4",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_5",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_6",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_7",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_8",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_9",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_10",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_11",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_12",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_13",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_14",
+      "split": "train",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_15",
+      "split": "val",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_16",
+      "split": "val",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_17",
+      "split": "val",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_18",
+      "split": "val",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    },
+    {
+      "id": "anchor_19",
+      "split": "val",
+      "kind": "anchor",
+      "neg_str": "",
+      "neg_id": -1
+    }
+  ]
+}

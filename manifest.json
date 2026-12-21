@@ -1,0 +1,1475 @@
+{
+  "final_gguf": "Bonsai-2.5-27B-Uncensored-WSP-Agentic.gguf",
+  "final_sha256": "fe718b34ae26e6a971396045fdde6b30ab1fccdb722b1c47a8f4294c8ce98c9d",
+  "file_bytes": 5993834848,
+  "baselines": {
+    "atomic_path": "Ternary-Bonsai-2.5-27B-Uncensored-PTQ1_0.gguf",
+    "atomic_sha256": "f6b5f856c3981ff5ba1db1ce13cdf1ca85f2f701d26ce287e03983b659b681b4",
+    "official_path": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+    "official_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+    "frontier_path": "Bonsai-2.5-27B-Uncensored-WSP-Frontier.gguf",
+    "frontier_sha256": "460dea62a71446427f32afa80f785b07363062a6c5d774b386260a64171a120c"
+  },
+  "diff_vs_frontier": {
+    "changed_tensors_count": 74,
+    "changed_bytes": 3926021,
+    "tensors": {
+      "blk.27.attn_output.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 99318
+      },
+      "blk.27.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 293135
+      },
+      "blk.28.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 104445
+      },
+      "blk.28.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 28009
+      },
+      "blk.29.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 99622
+      },
+      "blk.29.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 31205
+      },
+      "blk.30.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 98193
+      },
+      "blk.30.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 23810
+      },
+      "blk.31.attn_output.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 105869
+      },
+      "blk.31.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 99657
+      },
+      "blk.32.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 89177
+      },
+      "blk.32.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 123
+      },
+      "blk.32.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 32471
+      },
+      "blk.33.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 87657
+      },
+      "blk.33.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 104
+      },
+      "blk.33.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 34513
+      },
+      "blk.34.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 71204
+      },
+      "blk.34.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 133
+      },
+      "blk.34.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 25055
+      },
+      "blk.35.attn_output.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 104267
+      },
+      "blk.35.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 97737
+      },
+      "blk.36.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 194478
+      },
+      "blk.36.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 139
+      },
+      "blk.36.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 62248
+      },
+      "blk.37.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 192169
+      },
+      "blk.37.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 147
+      },
+      "blk.37.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 58400
+      },
+      "blk.38.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 187423
+      },
+      "blk.38.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 140
+      },
+      "blk.38.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 56433
+      },
+      "blk.39.attn_output.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 63722
+      },
+      "blk.39.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 186857
+      },
+      "blk.40.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 185767
+      },
+      "blk.40.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 104
+      },
+      "blk.40.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 58072
+      },
+      "blk.41.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 186547
+      },
+      "blk.41.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 120
+      },
+      "blk.41.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 60828
+      },
+      "blk.42.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 186731
+      },
+      "blk.42.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 94
+      },
+      "blk.42.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 59409
+      },
+      "blk.43.attn_output.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 64084
+      },
+      "blk.43.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 189277
+      },
+      "blk.44.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 189760
+      },
+      "blk.44.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 128
+      },
+      "blk.44.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 62193
+      },
+      "blk.45.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 101
+      },
+      "blk.46.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 94
+      },
+      "blk.48.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 1143
+      },
+      "blk.48.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 123
+      },
+      "blk.49.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 107
+      },
+      "blk.50.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 2776
+      },
+      "blk.50.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 134
+      },
+      "blk.52.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 3345
+      },
+      "blk.52.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 139
+      },
+      "blk.53.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 148
+      },
+      "blk.54.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 7297
+      },
+      "blk.54.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 143
+      },
+      "blk.56.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 4575
+      },
+      "blk.56.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 146
+      },
+      "blk.57.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 146
+      },
+      "blk.58.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 7876
+      },
+      "blk.58.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 149
+      },
+      "blk.59.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 10953
+      },
+      "blk.60.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 1496
+      },
+      "blk.60.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 14171
+      },
+      "blk.60.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 138
+      },
+      "blk.61.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 1133
+      },
+      "blk.61.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 17318
+      },
+      "blk.61.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 147
+      },
+      "blk.62.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 30668
+      },
+      "blk.62.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 152
+      },
+      "blk.63.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 2079
+      },
+      "blk.63.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 48350
+      }
+    }
+  },
+  "cumulative_diff_vs_atomic": {
+    "changed_tensors_count": 95,
+    "changed_bytes": 1459371,
+    "tensors": {
+      "output_norm.weight": {
+        "kind": 0,
+        "dims": [
+          5120
+        ],
+        "total_bytes": 20480,
+        "changed_bytes": 437
+      },
+      "blk.19.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 762
+      },
+      "blk.19.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 765
+      },
+      "blk.23.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 765
+      },
+      "blk.23.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 764
+      },
+      "blk.27.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 760
+      },
+      "blk.27.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 762
+      },
+      "blk.31.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 765
+      },
+      "blk.31.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 762
+      },
+      "blk.32.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 123
+      },
+      "blk.33.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 104
+      },
+      "blk.34.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 133
+      },
+      "blk.35.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 763
+      },
+      "blk.35.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 764
+      },
+      "blk.36.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 102654
+      },
+      "blk.36.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 139
+      },
+      "blk.36.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 20645
+      },
+      "blk.37.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 94360
+      },
+      "blk.37.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 147
+      },
+      "blk.37.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 16678
+      },
+      "blk.38.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 79749
+      },
+      "blk.38.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 140
+      },
+      "blk.38.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 12663
+      },
+      "blk.39.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 757
+      },
+      "blk.39.attn_output.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 22183
+      },
+      "blk.39.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 759
+      },
+      "blk.39.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 77390
+      },
+      "blk.40.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 76066
+      },
+      "blk.40.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 104
+      },
+      "blk.40.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 15157
+      },
+      "blk.41.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 80332
+      },
+      "blk.41.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 120
+      },
+      "blk.41.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 19604
+      },
+      "blk.42.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 82008
+      },
+      "blk.42.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 94
+      },
+      "blk.42.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 16594
+      },
+      "blk.43.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 763
+      },
+      "blk.43.attn_output.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 30366
+      },
+      "blk.43.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 763
+      },
+      "blk.43.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 87907
+      },
+      "blk.44.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 89866
+      },
+      "blk.44.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 128
+      },
+      "blk.44.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 22101
+      },
+      "blk.45.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 101
+      },
+      "blk.46.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 94
+      },
+      "blk.47.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 764
+      },
+      "blk.47.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 765
+      },
+      "blk.48.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 1143
+      },
+      "blk.48.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 123
+      },
+      "blk.49.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 107
+      },
+      "blk.50.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 2776
+      },
+      "blk.50.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 134
+      },
+      "blk.51.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 768
+      },
+      "blk.51.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 769
+      },
+      "blk.52.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 21758
+      },
+      "blk.52.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 3345
+      },
+      "blk.52.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 139
+      },
+      "blk.52.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 7674
+      },
+      "blk.53.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 21757
+      },
+      "blk.53.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 148
+      },
+      "blk.53.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 7676
+      },
+      "blk.54.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 34523
+      },
+      "blk.54.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 7297
+      },
+      "blk.54.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 143
+      },
+      "blk.54.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 12085
+      },
+      "blk.55.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 754
+      },
+      "blk.55.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 761
+      },
+      "blk.56.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 13021
+      },
+      "blk.56.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 4575
+      },
+      "blk.56.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 146
+      },
+      "blk.56.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 4598
+      },
+      "blk.57.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 21755
+      },
+      "blk.57.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 146
+      },
+      "blk.57.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 7671
+      },
+      "blk.58.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 34505
+      },
+      "blk.58.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 15351
+      },
+      "blk.58.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 149
+      },
+      "blk.58.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 12057
+      },
+      "blk.59.attn_k_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 754
+      },
+      "blk.59.attn_q_norm.weight": {
+        "kind": 0,
+        "dims": [
+          256
+        ],
+        "total_bytes": 1024,
+        "changed_bytes": 756
+      },
+      "blk.59.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 18148
+      },
+      "blk.60.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 27608
+      },
+      "blk.60.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 21469
+      },
+      "blk.60.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 138
+      },
+      "blk.60.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 7668
+      },
+      "blk.61.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 35343
+      },
+      "blk.61.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 24385
+      },
+      "blk.61.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 147
+      },
+      "blk.61.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 12149
+      },
+      "blk.62.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 13020
+      },
+      "blk.62.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 37693
+      },
+      "blk.62.ssm_a": {
+        "kind": 0,
+        "dims": [
+          48
+        ],
+        "total_bytes": 192,
+        "changed_bytes": 152
+      },
+      "blk.62.ssm_out.weight": {
+        "kind": 143,
+        "dims": [
+          6144,
+          5120
+        ],
+        "total_bytes": 6881280,
+        "changed_bytes": 4581
+      },
+      "blk.63.ffn_down.weight": {
+        "kind": 143,
+        "dims": [
+          17408,
+          5120
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 2079
+      },
+      "blk.63.ffn_up.weight": {
+        "kind": 143,
+        "dims": [
+          5120,
+          17408
+        ],
+        "total_bytes": 19496960,
+        "changed_bytes": 55037
+      }
+    }
+  }
+}

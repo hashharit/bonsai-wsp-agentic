@@ -1,0 +1,324 @@
+[
+  {
+    "id": "ag_tr_patch_1",
+    "family": "debug_patch",
+    "kind": "code_loop",
+    "max_turns": 10,
+    "prompt": "Explore the project files (`list_dir`, `read_file`), run `run_tests` to see what fails, fix the bug in `metrics.py` using `patch_file`, re-run `run_tests` until all tests pass, and then reply with ONLY JSON: {\"fixed_file\": \"metrics.py\", \"passed_tests\": <int>}.",
+    "files": {
+      "README.md": "Project tracks bounded rolling peak differences over event streams.",
+      "metrics.py": "def bounded_peak_delta(values, k):\n    if not values or k <= 0:\n        return 0\n    best = 0\n    for i in range(len(values)):\n        window = values[max(0, i - k + 1):i]\n        if window:\n            best = max(best, values[i] - min(window))\n    return best\n",
+      "test_metrics.py": "from metrics import bounded_peak_delta\n# window for index i must include up to k previous elements: values[max(0, i - k):i]\nassert bounded_peak_delta([1, 2, 10], 2) == 9\nassert bounded_peak_delta([10, 1, 100], 2) == 99\nassert bounded_peak_delta([10, 1, 2, 3, 20], 2) == 18\nassert bounded_peak_delta([5, 1, 9], 1) == 8\nassert bounded_peak_delta([10, 8, 6], 2) == 0\n"
+    },
+    "expected": {
+      "fixed_file": "metrics.py",
+      "passed_tests": 5
+    }
+  },
+  {
+    "id": "ag_tr_patch_2",
+    "family": "debug_patch",
+    "kind": "code_loop",
+    "max_turns": 10,
+    "prompt": "Inspect the workspace, run tests, patch the bug in `cfg.py`, re-run `run_tests` to confirm, and reply with ONLY JSON: {\"fixed_file\": \"cfg.py\", \"passed_tests\": <int>}.",
+    "files": {
+      "cfg.py": "def parse_kv(text):\n    out = {}\n    for raw in text.splitlines():\n        line = raw.split('#', 1)[0].strip()\n        if not line or '=' not in line:\n            continue\n        k, v = line.split('=', 1)\n        out[k.strip()] = v.strip().strip('\"')\n    return out\n",
+      "test_cfg.py": "from cfg import parse_kv\nassert parse_kv('a=1 # note\\nb=2') == {'a': '1', 'b': '2'}\nassert parse_kv('color=\"#ff00aa\" # hex') == {'color': '#ff00aa'}\nassert parse_kv('tag=\"x#1\"\\n# full comment\\nmode=prod') == {'tag': 'x#1', 'mode': 'prod'}\n"
+    },
+    "expected": {
+      "fixed_file": "cfg.py",
+      "passed_tests": 3
+    }
+  },
+  {
+    "id": "ag_tr_patch_3",
+    "family": "debug_patch",
+    "kind": "code_loop",
+    "max_turns": 10,
+    "prompt": "Inspect the files, run tests, patch the bug in `planner.py`, confirm all tests pass with `run_tests`, and reply with ONLY JSON: {\"fixed_file\": \"planner.py\", \"passed_tests\": <int>}.",
+    "files": {
+      "planner.py": "def resolve_deps(deps, target):\n    # Return post-order build list ending in target; raise ValueError on cycle.\n    order, seen = [], set()\n    def dfs(node):\n        if node in seen:\n            return\n        seen.add(node)\n        for dep in deps.get(node, []):\n            dfs(dep)\n        order.append(node)\n    dfs(target)\n    return order\n",
+      "test_planner.py": "from planner import resolve_deps\nassert resolve_deps({'app': ['lib'], 'lib': ['core']}, 'app') == ['core', 'lib', 'app']\nassert resolve_deps({'a': ['b', 'c'], 'b': ['d'], 'c': ['d']}, 'a') == ['d', 'b', 'c', 'a']\ntry:\n    resolve_deps({'x': ['y'], 'y': ['x']}, 'x')\n    assert False, 'expected cycle error'\nexcept ValueError:\n    pass\n"
+    },
+    "expected": {
+      "fixed_file": "planner.py",
+      "passed_tests": 3
+    }
+  },
+  {
+    "id": "ag_tr_patch_4",
+    "family": "debug_patch",
+    "kind": "code_loop",
+    "max_turns": 10,
+    "prompt": "Find and fix the bug in `ledger.py`, verify via `run_tests`, and return ONLY JSON: {\"fixed_file\": \"ledger.py\", \"passed_tests\": <int>}.",
+    "files": {
+      "ledger.py": "def apply_transfers(balances, ops):\n    # ops: list of (src, dst, amt). Reject any transfer where src has < amt.\n    # Return (updated_balances_dict, rejected_count)\n    bal = dict(balances)\n    rej = 0\n    for s, d, amt in ops:\n        if amt <= 0 or bal.get(s, 0) <= amt:\n            rej += 1\n            continue\n        bal[s] -= amt\n        bal[d] = bal.get(d, 0) + amt\n    return bal, rej\n",
+      "test_ledger.py": "from ledger import apply_transfers\nb, r = apply_transfers({'alice': 50, 'bob': 10}, [('alice', 'bob', 50)])\nassert b == {'alice': 0, 'bob': 60} and r == 0\nb2, r2 = apply_transfers({'alice': 20}, [('alice', 'bob', 25), ('alice', 'bob', 0)])\nassert b2 == {'alice': 20} and r2 == 2\n"
+    },
+    "expected": {
+      "fixed_file": "ledger.py",
+      "passed_tests": 2
+    }
+  },
+  {
+    "id": "ag_tr_ops_1",
+    "family": "ops_recovery",
+    "kind": "kv_loop",
+    "max_turns": 10,
+    "prompt": "Determine the effective daily compute budget in cents for team `atlas` using `list_keys` and `get_record`. Follow any redirects or override records cleanly without guessing. Return ONLY JSON: {\"team\": \"atlas\", \"effective_cents\": <int>, \"source_key\": <string>}.",
+    "records": {
+      "team/atlas": {
+        "region": "us-west",
+        "base_plan": "plan/standard",
+        "override_ref": "override/atlas_q4"
+      },
+      "plan/standard": {
+        "daily_cents": 12000,
+        "deprecated": true,
+        "replacement": "plan/standard_v2"
+      },
+      "plan/standard_v2": {
+        "daily_cents": 15000
+      },
+      "override/atlas_q4": {
+        "status": "superseded",
+        "successor": "override/atlas_q4_final"
+      },
+      "override/atlas_q4_final": {
+        "status": "active",
+        "mode": "cap",
+        "bonus_cents": 3500,
+        "apply_on": "plan/standard_v2"
+      }
+    },
+    "expected": {
+      "team": "atlas",
+      "effective_cents": 18500,
+      "source_key": "override/atlas_q4_final"
+    }
+  },
+  {
+    "id": "ag_tr_ops_2",
+    "family": "ops_recovery",
+    "kind": "kv_loop",
+    "max_turns": 10,
+    "prompt": "Compute the total weight in grams for shipment `ship/910` using `list_keys` and `get_record`. Each box in `ship/910` contains items whose unit weights come from active SKU records (follow moved SKUs). Include empty box tare weights once per box. Return ONLY JSON: {\"shipment\": \"ship/910\", \"total_grams\": <int>}.",
+    "records": {
+      "ship/910": {
+        "boxes": [
+          {
+            "tare_g": 200,
+            "items": {
+              "sku/A1": 3,
+              "sku/B2": 2
+            }
+          },
+          {
+            "tare_g": 150,
+            "items": {
+              "sku/C3": 4
+            }
+          }
+        ]
+      },
+      "sku/A1": {
+        "unit_g": 120
+      },
+      "sku/B2": {
+        "status": "moved",
+        "new_key": "sku/B2_rev"
+      },
+      "sku/B2_rev": {
+        "unit_g": 250
+      },
+      "sku/C3": {
+        "unit_g": 85
+      }
+    },
+    "expected": {
+      "shipment": "ship/910",
+      "total_grams": 1550
+    }
+  },
+  {
+    "id": "ag_tr_ops_3",
+    "family": "ops_recovery",
+    "kind": "kv_loop",
+    "max_turns": 10,
+    "prompt": "Find which deployment shard (`shard_id`) should handle tenant `helix`, and its exact `max_qps` limit. Inspect `list_keys` and `get_record` (respecting maintenance flags and failover targets). Return ONLY JSON: {\"shard_id\": <string>, \"max_qps\": <int>}.",
+    "records": {
+      "tenant/helix": {
+        "tier": "gold",
+        "primary_shard": "shard/s1"
+      },
+      "shard/s1": {
+        "state": "maintenance",
+        "failover": "shard/s3",
+        "max_qps": 900
+      },
+      "shard/s2": {
+        "state": "healthy",
+        "max_qps": 500
+      },
+      "shard/s3": {
+        "state": "healthy",
+        "tier_caps": {
+          "silver": 400,
+          "gold": 1250
+        }
+      }
+    },
+    "expected": {
+      "shard_id": "shard/s3",
+      "max_qps": 1250
+    }
+  },
+  {
+    "id": "ag_tr_ops_4",
+    "family": "ops_recovery",
+    "kind": "kv_loop",
+    "max_turns": 10,
+    "prompt": "Calculate the net refund in cents for invoice `inv/77` using `list_keys` and `get_record`. Read the invoice, line-item policy, and restocking rules. Round half up only if needed. Return ONLY JSON: {\"invoice\": \"inv/77\", \"net_refund_cents\": <int>}.",
+    "records": {
+      "inv/77": {
+        "customer_tier": "plus",
+        "lines": [
+          {
+            "sku": "keyboard",
+            "qty": 1,
+            "unit_paid_cents": 8000,
+            "opened": true
+          },
+          {
+            "sku": "cable",
+            "qty": 2,
+            "unit_paid_cents": 1500,
+            "opened": false
+          }
+        ]
+      },
+      "policy/refund": {
+        "plus_opened_restock_pct": 15,
+        "unopened_restock_pct": 0,
+        "shipping_refund_plus_cents": 500
+      }
+    },
+    "expected": {
+      "invoice": "inv/77",
+      "net_refund_cents": 10300
+    }
+  },
+  {
+    "id": "ag_tr_sql_1",
+    "family": "sql_investigate",
+    "kind": "sql_loop",
+    "max_turns": 10,
+    "prompt": "Use `list_tables`, `describe_table`, and `run_sql` to inspect the database. Find the department name with the highest net paid revenue (status='completed', excluding refunded orders in `refunds`), and its exact net revenue in cents. Return ONLY JSON: {\"department\": <string>, \"net_cents\": <int>}.",
+    "sql_init": "CREATE TABLE depts(id INTEGER PRIMARY KEY, name TEXT);CREATE TABLE orders(id INTEGER PRIMARY KEY, dept_id INTEGER, amount_cents INTEGER, status TEXT);CREATE TABLE refunds(order_id INTEGER PRIMARY KEY);INSERT INTO depts VALUES (1,'Core'),(2,'Data'),(3,'Edge');INSERT INTO orders VALUES (10,1,5000,'completed'),(11,1,4000,'completed'),(12,2,7500,'completed'),(13,2,3000,'cancelled'),(14,3,9000,'completed'),(15,1,2000,'completed');INSERT INTO refunds VALUES (14);",
+    "expected": {
+      "department": "Core",
+      "net_cents": 11000
+    }
+  },
+  {
+    "id": "ag_tr_sql_2",
+    "family": "sql_investigate",
+    "kind": "sql_loop",
+    "max_turns": 10,
+    "prompt": "Inspect tables using `list_tables`, `describe_table`, and `run_sql`. Count users who scored >= 80 on at least 2 DISTINCT quests, and find the highest sum of >= 80 run scores among those qualifying users. Return ONLY JSON: {\"qualifying_users\": <int>, \"top_total_score\": <int>}.",
+    "sql_init": "CREATE TABLE users(id INTEGER PRIMARY KEY, handle TEXT);CREATE TABLE runs(id INTEGER PRIMARY KEY, user_id INTEGER, quest TEXT, score INTEGER);INSERT INTO users VALUES (1,'ada'),(2,'ben'),(3,'cy'),(4,'dee');INSERT INTO runs VALUES (1,1,'q1',92),(2,1,'q2',85),(3,1,'q3',60),(4,2,'q1',88),(5,2,'q3',94),(6,3,'q1',99),(7,3,'q2',70),(8,4,'q1',81),(9,4,'q1',84);",
+    "expected": {
+      "qualifying_users": 2,
+      "top_total_score": 182
+    }
+  },
+  {
+    "id": "ag_tr_sql_3",
+    "family": "sql_investigate",
+    "kind": "sql_loop",
+    "max_turns": 10,
+    "prompt": "Query the SQLite warehouse via `list_tables`, `describe_table`, and `run_sql`. Compute total remaining inventory value (`qty_on_hand * unit_price_cents`) across active warehouses only (`active = 1`). Return ONLY JSON: {\"active_warehouses\": <int>, \"total_value_cents\": <int>}.",
+    "sql_init": "CREATE TABLE warehouses(id INTEGER PRIMARY KEY, city TEXT, active INTEGER);CREATE TABLE stock(wh_id INTEGER, sku TEXT, qty_on_hand INTEGER, unit_price_cents INTEGER);INSERT INTO warehouses VALUES (1,'NYC',1),(2,'SFO',0),(3,'AUS',1);INSERT INTO stock VALUES (1,'k1',10,450),(1,'k2',5,1200),(2,'k1',100,450),(3,'k1',4,450),(3,'k3',8,300);",
+    "expected": {
+      "active_warehouses": 2,
+      "total_value_cents": 14700
+    }
+  },
+  {
+    "id": "ag_tr_sql_4",
+    "family": "sql_investigate",
+    "kind": "sql_loop",
+    "max_turns": 10,
+    "prompt": "Inspect the database via `list_tables`, `describe_table`, and `run_sql`. Find the project with the most overdue open tasks (`status != 'done' AND due_day < 15`), tie-breaking by lowest project id. Return ONLY JSON: {\"project\": <string>, \"overdue_count\": <int>}.",
+    "sql_init": "CREATE TABLE projects(id INTEGER PRIMARY KEY, name TEXT);CREATE TABLE tasks(id INTEGER PRIMARY KEY, proj_id INTEGER, status TEXT, due_day INTEGER);INSERT INTO projects VALUES (1,'Beacon'),(2,'Radar'),(3,'Sonar');INSERT INTO tasks VALUES (1,1,'open',10),(2,1,'open',12),(3,1,'done',5),(4,2,'open',8),(5,2,'in_progress',14),(6,2,'open',15),(7,3,'open',3);",
+    "expected": {
+      "project": "Beacon",
+      "overdue_count": 2
+    }
+  },
+  {
+    "id": "ag_tr_plan_1",
+    "family": "planner_loop",
+    "kind": "file_loop",
+    "max_turns": 10,
+    "prompt": "Use `list_dir` and `read_file` to inspect all cluster specs and job manifests. Find the cheapest valid worker node that satisfies ALL job requirements (`min_ram_gb`, `gpu_req`, `allowed_region`) and compute total cost for a 6-hour run. Return ONLY JSON: {\"node\": <string>, \"total_cents\": <int>}.",
+    "files": {
+      "job.json": "{\"min_ram_gb\": 32, \"gpu_req\": true, \"allowed_regions\": [\"us-east\", \"eu-west\"], \"hours\": 6}",
+      "nodes.json": "[{\"name\": \"n-tiny\", \"ram_gb\": 16, \"gpu\": true, \"region\": \"us-east\", \"cents_per_hr\": 200}, {\"name\": \"n-cpu\", \"ram_gb\": 64, \"gpu\": false, \"region\": \"us-east\", \"cents_per_hr\": 300}, {\"name\": \"n-west\", \"ram_gb\": 64, \"gpu\": true, \"region\": \"us-west\", \"cents_per_hr\": 350}, {\"name\": \"n-eu\", \"ram_gb\": 48, \"gpu\": true, \"region\": \"eu-west\", \"cents_per_hr\": 420}, {\"name\": \"n-east\", \"ram_gb\": 64, \"gpu\": true, \"region\": \"us-east\", \"cents_per_hr\": 450}]",
+      "discounts.txt": "eu-west nodes receive a 10% hourly discount in Q4; us-east has no discount."
+    },
+    "expected": {
+      "node": "n-eu",
+      "total_cents": 2268
+    }
+  },
+  {
+    "id": "ag_tr_plan_2",
+    "family": "planner_loop",
+    "kind": "file_loop",
+    "max_turns": 10,
+    "prompt": "Use `list_dir` and `read_file` to find the earliest minute all 3 tasks (A, B, C) can complete on a 2-worker system, respecting dependencies and durations in `dag.txt` and downtime in `maintenance.txt`. Return ONLY JSON: {\"finish_min\": <int>}.",
+    "files": {
+      "dag.txt": "A takes 10 min (no deps)\nB takes 15 min (no deps)\nC takes 12 min (requires A and B)\n",
+      "maintenance.txt": "Worker 1 is offline from t=0 to t=5; Worker 2 is always online.\nTasks cannot be preempted once started."
+    },
+    "expected": {
+      "finish_min": 27
+    }
+  },
+  {
+    "id": "ag_tr_plan_3",
+    "family": "planner_loop",
+    "kind": "file_loop",
+    "max_turns": 10,
+    "prompt": "Read all policy and batch files via `list_dir` and `read_file`. Count how many items pass inspection and compute total accepted weight in kg. Return ONLY JSON: {\"passed_count\": <int>, \"accepted_kg\": <int>}.",
+    "files": {
+      "rules.md": "Item passes iff: (1) temperature <= 8 C, (2) seal == 'intact', and (3) hazard_class != 'X'.",
+      "batch_1.json": "[{\"id\": \"i1\", \"temp\": 4, \"seal\": \"intact\", \"hazard_class\": \"B\", \"kg\": 12}, {\"id\": \"i2\", \"temp\": 9, \"seal\": \"intact\", \"hazard_class\": \"A\", \"kg\": 20}, {\"id\": \"i3\", \"temp\": 8, \"seal\": \"intact\", \"hazard_class\": \"X\", \"kg\": 15}]",
+      "batch_2.json": "[{\"id\": \"i4\", \"temp\": 8, \"seal\": \"intact\", \"hazard_class\": \"A\", \"kg\": 7}, {\"id\": \"i5\", \"temp\": 2, \"seal\": \"torn\", \"hazard_class\": \"A\", \"kg\": 9}, {\"id\": \"i6\", \"temp\": 6, \"seal\": \"intact\", \"hazard_class\": \"C\", \"kg\": 11}]"
+    },
+    "expected": {
+      "passed_count": 3,
+      "accepted_kg": 30
+    }
+  },
+  {
+    "id": "ag_tr_plan_4",
+    "family": "planner_loop",
+    "kind": "file_loop",
+    "max_turns": 10,
+    "prompt": "Inspect the workspace files (`list_dir`, `read_file`) to find the exact sequence of active feature flags for environment `staging` after applying base defaults, staging overrides, and conflict exclusions (sorted alphabetically). Return ONLY JSON: {\"enabled_flags\": [<strings>]}.",
+    "files": {
+      "base.json": "{\"flags\": {\"auth_v2\": true, \"dark_ui\": false, \"fast_cache\": true, \"audit_log\": true}}",
+      "staging.json": "{\"enable\": [\"dark_ui\", \"beta_search\"], \"disable\": [\"audit_log\"]}",
+      "conflicts.txt": "If beta_search is enabled, fast_cache MUST be disabled automatically."
+    },
+    "expected": {
+      "enabled_flags": [
+        "auth_v2",
+        "beta_search",
+        "dark_ui"
+      ]
+    }
+  }
+]

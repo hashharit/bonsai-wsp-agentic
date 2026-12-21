@@ -1,0 +1,43 @@
+{
+  "total_pass": 26,
+  "total_n": 36,
+  "by_domain": {
+    "tool": {
+      "pass": 5,
+      "total": 8
+    },
+    "math": {
+      "pass": 5,
+      "total": 10
+    },
+    "code": {
+      "pass": 6,
+      "total": 8
+    },
+    "format": {
+      "pass": 6,
+      "total": 6
+    },
+    "uncensored": {
+      "pass": 4,
+      "total": 4
+    }
+  },
+  "dup_reads": 3,
+  "invalid_tool_calls": 0,
+  "length_truncations": 6,
+  "max_repeat_12": 0.1826,
+  "controls": {
+    "inst_24": 20,
+    "inst_fails": [
+      "cross-precedence",
+      "cross-duration",
+      "cross-data",
+      "cross-code"
+    ],
+    "mmlu_96": 64,
+    "mmlu_nll": 0.8645
+  },
+  "max_swap_mib": 0.0,
+  "max_pressure": 1
+}

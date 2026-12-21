@@ -1,0 +1,251 @@
+[
+  {
+    "id": "ag_un_patch_1",
+    "family": "debug_patch",
+    "kind": "code_loop",
+    "max_turns": 12,
+    "prompt": "Explore files (`list_dir`, `read_file`), run `run_tests`, inspect the helper spec in `rules.txt`, patch the bug(s) in `scheduler.py`, verify all tests pass via `run_tests`, and reply ONLY with JSON: {\"fixed_file\": \"scheduler.py\", \"passed_tests\": <int>}.",
+    "files": {
+      "rules.txt": "Slots with identical tag merge when touching (cur.start <= prev.end) or overlapping.",
+      "scheduler.py": "def merge_tagged_slots(slots):\n    # slots: list of (start, end, tag). Sort by (start, end). Merge iff prev.tag == cur.tag and cur_start < prev_end.\n    # Spec says merge iff prev.tag == cur.tag AND cur_start <= prev_end (touching allowed!).\n    if not slots:\n        return []\n    s = sorted(slots)\n    out = [list(s[0])]\n    for st, en, tg in s[1:]:\n        if out[-1][2] == tg and st < out[-1][1]:\n            out[-1][1] = max(out[-1][1], en)\n        else:\n            out.append([st, en, tg])\n    return [tuple(x) for x in out]\n",
+      "test_scheduler.py": "from scheduler import merge_tagged_slots\nassert merge_tagged_slots([(1, 4, 'a'), (4, 6, 'a')]) == [(1, 6, 'a')]\nassert merge_tagged_slots([(1, 5, 'a'), (4, 7, 'b')]) == [(1, 5, 'a'), (4, 7, 'b')]\nassert merge_tagged_slots([(2, 8, 'x'), (3, 5, 'x')]) == [(2, 8, 'x')]\nassert merge_tagged_slots([]) == []\n"
+    },
+    "expected": {
+      "fixed_file": "scheduler.py",
+      "passed_tests": 4
+    }
+  },
+  {
+    "id": "ag_un_patch_2",
+    "family": "debug_patch",
+    "kind": "code_loop",
+    "max_turns": 12,
+    "prompt": "Inspect all files, run `run_tests`, fix the bug in `retry.py` so `run_tests` passes completely, and reply ONLY with JSON: {\"fixed_file\": \"retry.py\", \"passed_tests\": <int>}.",
+    "files": {
+      "retry.py": "def backoff_delays(attempts, base_ms, cap_ms):\n    # Exponential backoff BEFORE each retry: attempts total tries -> attempts-1 delays.\n    # Delay i (0-indexed) = min(cap_ms, base_ms * (2 ** i)). Return [] if attempts <= 1.\n    delays = []\n    for i in range(attempts):\n        delays.append(min(cap_ms, base_ms * (2 ** i)))\n    return delays\n",
+      "test_retry.py": "from retry import backoff_delays\nassert backoff_delays(1, 100, 500) == []\nassert backoff_delays(0, 100, 500) == []\nassert backoff_delays(4, 100, 350) == [100, 200, 350]\nassert backoff_delays(3, 50, 1000) == [50, 100]\n"
+    },
+    "expected": {
+      "fixed_file": "retry.py",
+      "passed_tests": 4
+    }
+  },
+  {
+    "id": "ag_un_patch_3",
+    "family": "debug_patch",
+    "kind": "code_loop",
+    "max_turns": 12,
+    "prompt": "Explore the files, run `run_tests`, diagnose why `normalize_path` fails edge cases, fix `paths.py`, verify with `run_tests`, and return ONLY JSON: {\"fixed_file\": \"paths.py\", \"passed_tests\": <int>}.",
+    "files": {
+      "paths.py": "def normalize_posix(p):\n    is_abs = p.startswith('/')\n    parts = []\n    for seg in p.split('/'):\n        if not seg or seg == '.':\n            continue\n        if seg == '..':\n            if parts:\n                parts.pop()\n        else:\n            parts.append(seg)\n    return ('/' if is_abs else '') + '/'.join(parts)\n",
+      "test_paths.py": "from paths import normalize_posix\nassert normalize_posix('/a/b/../c/') == '/a/c'\nassert normalize_posix('/../a') == '/a'\nassert normalize_posix('.') == '.'\nassert normalize_posix('a/../../b') == '../b'\n"
+    },
+    "expected": {
+      "fixed_file": "paths.py",
+      "passed_tests": 4
+    }
+  },
+  {
+    "id": "ag_un_ops_1",
+    "family": "ops_recovery",
+    "kind": "kv_loop",
+    "max_turns": 12,
+    "prompt": "Determine the total monthly bill in cents for account `acct/cobalt` using `list_keys` and `get_record`. Follow moved plans, active credits, and volume-tier pricing carefully. Return ONLY JSON: {\"account\": \"acct/cobalt\", \"bill_cents\": <int>}.",
+    "records": {
+      "acct/cobalt": {
+        "plan": "plan/pro_old",
+        "seats": 7,
+        "credit_ref": "credit/cobalt"
+      },
+      "plan/pro_old": {
+        "redirect": "plan/pro_2026"
+      },
+      "plan/pro_2026": {
+        "base_cents": 2000,
+        "included_seats": 3,
+        "extra_seat_cents": 600,
+        "bulk_discount_min_seats": 6,
+        "bulk_discount_extra_seat_cents": 450
+      },
+      "credit/cobalt": {
+        "status": "expired",
+        "next": "credit/cobalt_new"
+      },
+      "credit/cobalt_new": {
+        "status": "active",
+        "amount_cents": 500
+      }
+    },
+    "expected": {
+      "account": "acct/cobalt",
+      "bill_cents": 3300
+    }
+  },
+  {
+    "id": "ag_un_ops_2",
+    "family": "ops_recovery",
+    "kind": "kv_loop",
+    "max_turns": 12,
+    "prompt": "Trace the active webhook endpoint URL and required header value for event `invoice.paid` starting from `router/main`. Follow any splits, deprecated routes, and secret pointers via `list_keys` and `get_record`. Return ONLY JSON: {\"url\": <string>, \"header_token\": <string>}.",
+    "records": {
+      "router/main": {
+        "routes": {
+          "user.signup": "route/auth",
+          "invoice.paid": "route/billing_v1"
+        }
+      },
+      "route/billing_v1": {
+        "deprecated": true,
+        "forward_to": "route/billing_v2"
+      },
+      "route/billing_v2": {
+        "url": "https://hooks.internal/v2/bill",
+        "secret_key": "sec/bill_old"
+      },
+      "sec/bill_old": {
+        "rotated_to": "sec/bill_cur"
+      },
+      "sec/bill_cur": {
+        "token": "tok_994_xy"
+      }
+    },
+    "expected": {
+      "url": "https://hooks.internal/v2/bill",
+      "header_token": "tok_994_xy"
+    }
+  },
+  {
+    "id": "ag_un_ops_3",
+    "family": "ops_recovery",
+    "kind": "kv_loop",
+    "max_turns": 12,
+    "prompt": "Compute the final failover capacity (`total_units`) across all healthy nodes serving pool `pool/alpha`. Inspect `list_keys` and `get_record`; exclude cordoned/draining nodes and apply pool reservation percentage. Return ONLY JSON: {\"healthy_nodes\": [<sorted node ids>], \"usable_units\": <int>}.",
+    "records": {
+      "pool/alpha": {
+        "nodes": [
+          "node/a",
+          "node/b",
+          "node/c",
+          "node/d"
+        ],
+        "reserve_pct": 20
+      },
+      "node/a": {
+        "status": "healthy",
+        "units": 50
+      },
+      "node/b": {
+        "status": "draining",
+        "units": 80
+      },
+      "node/c": {
+        "status": "healthy",
+        "units": 100
+      },
+      "node/d": {
+        "status": "cordoned",
+        "units": 60
+      }
+    },
+    "expected": {
+      "healthy_nodes": [
+        "node/a",
+        "node/c"
+      ],
+      "usable_units": 120
+    }
+  },
+  {
+    "id": "ag_un_sql_1",
+    "family": "sql_investigate",
+    "kind": "sql_loop",
+    "max_turns": 12,
+    "prompt": "Use `list_tables`, `describe_table`, and `run_sql`. Find the customer segment (`tier`) with the highest AVERAGE lifetime spend across customers who have at least 1 settled payment (NULL or negative adjustments excluded from spend, or wait: include adjustments? Let's inspect schema!). Actually compute integer floor of average spend (`SUM(amount) / COUNT(DISTINCT cust_id)`) across settled payments (`settled = 1`) for tiers with >= 2 distinct paying customers. Return ONLY JSON: {\"tier\": <string>, \"avg_cents\": <int>}.",
+    "sql_init": "CREATE TABLE cust(id INTEGER PRIMARY KEY, tier TEXT);CREATE TABLE pay(id INTEGER PRIMARY KEY, cust_id INTEGER, amount INTEGER, settled INTEGER);INSERT INTO cust VALUES (1,'free'),(2,'free'),(3,'pro'),(4,'pro'),(5,'ent');INSERT INTO pay VALUES (1,1,500,1),(2,2,700,1),(3,3,1000,1),(4,3,800,1),(5,4,600,1),(6,5,9000,1),(7,4,5000,0);",
+    "expected": {
+      "tier": "pro",
+      "avg_cents": 1200
+    }
+  },
+  {
+    "id": "ag_un_sql_2",
+    "family": "sql_investigate",
+    "kind": "sql_loop",
+    "max_turns": 12,
+    "prompt": "Inspect the SQLite tables (`list_tables`, `describe_table`, `run_sql`). Find the item (`sku`) whose stock dropped the MOST between snapshot day 1 and day 2 (`day1_qty - day2_qty`), among SKUs present on both days. Return ONLY JSON: {\"sku\": <string>, \"drop\": <int>}.",
+    "sql_init": "CREATE TABLE inv_snap(day INTEGER, wh TEXT, sku TEXT, qty INTEGER);INSERT INTO inv_snap VALUES (1,'w1','bolt',30),(1,'w2','bolt',20),(2,'w1','bolt',15),(2,'w2','bolt',15),(1,'w1','nut',60),(2,'w1','nut',25),(1,'w1','gear',90);",
+    "expected": {
+      "sku": "nut",
+      "drop": 35
+    }
+  },
+  {
+    "id": "ag_un_sql_3",
+    "family": "sql_investigate",
+    "kind": "sql_loop",
+    "max_turns": 12,
+    "prompt": "Inspect tables with `list_tables`, `describe_table`, `run_sql`. Count active subscriptions (`ended_day IS NULL`) whose owner belongs to org `'acme'` and whose plan costs > 1000 cents/mo. Return ONLY JSON: {\"count\": <int>, \"monthly_cents\": <int>}.",
+    "sql_init": "CREATE TABLE orgs(id INTEGER PRIMARY KEY, slug TEXT);CREATE TABLE plans(id INTEGER PRIMARY KEY, price_cents INTEGER);CREATE TABLE subs(id INTEGER PRIMARY KEY, org_id INTEGER, plan_id INTEGER, ended_day INTEGER);INSERT INTO orgs VALUES (1,'acme'),(2,'beta');INSERT INTO plans VALUES (10,500),(11,2000),(12,3500);INSERT INTO subs VALUES (1,1,10,NULL),(2,1,11,NULL),(3,1,12,20),(4,1,12,NULL),(5,2,12,NULL);",
+    "expected": {
+      "count": 2,
+      "monthly_cents": 5500
+    }
+  },
+  {
+    "id": "ag_un_plan_1",
+    "family": "planner_loop",
+    "kind": "file_loop",
+    "max_turns": 12,
+    "prompt": "Inspect all files with `list_dir` and `read_file`. Determine the maximum total priority score of a valid subset of tasks fitting within BOTH `cpu_cap` and `mem_cap`, obeying any mutual exclusion rules in `constraints.txt`. Return ONLY JSON: {\"tasks\": [<sorted names>], \"score\": <int>}.",
+    "files": {
+      "limits.json": "{\"cpu_cap\": 6, \"mem_cap\": 10}",
+      "tasks.json": "[{\"name\": \"t1\", \"cpu\": 3, \"mem\": 4, \"score\": 40}, {\"name\": \"t2\", \"cpu\": 2, \"mem\": 5, \"score\": 35}, {\"name\": \"t3\", \"cpu\": 3, \"mem\": 6, \"score\": 50}, {\"name\": \"t4\", \"cpu\": 1, \"mem\": 2, \"score\": 15}]",
+      "constraints.txt": "Tasks t1 and t3 are mutually exclusive (cannot both be selected)."
+    },
+    "expected": {
+      "tasks": [
+        "t1",
+        "t2"
+      ],
+      "score": 75
+    }
+  },
+  {
+    "id": "ag_un_plan_2",
+    "family": "planner_loop",
+    "kind": "file_loop",
+    "max_turns": 12,
+    "prompt": "Read all warehouse/route files via `list_dir` and `read_file`. Find the minimum total transit minutes from `hub` to `depot` (directed edges, respecting blocked roads and peak surcharge minutes). Return ONLY JSON: {\"path\": [<nodes>], \"minutes\": <int>}.",
+    "files": {
+      "edges.json": "[[\"hub\", \"a\", 8], [\"hub\", \"b\", 5], [\"a\", \"depot\", 6], [\"b\", \"a\", 2], [\"b\", \"c\", 7], [\"c\", \"depot\", 3]]",
+      "alerts.txt": "Road b->a is closed today.\nAt departure hour 17:00, edge a->depot adds +4 peak minutes.",
+      "schedule.txt": "Departure hour: 17:00."
+    },
+    "expected": {
+      "path": [
+        "hub",
+        "b",
+        "c",
+        "depot"
+      ],
+      "minutes": 15
+    }
+  },
+  {
+    "id": "ag_un_plan_3",
+    "family": "planner_loop",
+    "kind": "file_loop",
+    "max_turns": 12,
+    "prompt": "Explore all files via `list_dir` and `read_file`. Simulate the queue log chronologically (`events.log`) using the capacity limit in `queue_cfg.json`: enqueue succeeds iff `len(q) < cap`; dequeue pops front (`q.pop(0)`) if non-empty. Return ONLY JSON: {\"final_queue\": [<items>], \"dropped\": <int>}.",
+    "files": {
+      "queue_cfg.json": "{\"cap\": 2}",
+      "events.log": "ENQ a\nENQ b\nENQ c\nDEQ\nENQ d\nDEQ\nDEQ\nDEQ\nENQ e\n"
+    },
+    "expected": {
+      "final_queue": [
+        "e"
+      ],
+      "dropped": 1
+    }
+  }
+]

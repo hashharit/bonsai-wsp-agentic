@@ -1,0 +1,11 @@
+*.gguf
+*.bin
+*.f32
+results/*.tsv
+probes/
+logs/
+candidates/
+__pycache__/
+*.pyc
+.DS_Store
+multi_probe

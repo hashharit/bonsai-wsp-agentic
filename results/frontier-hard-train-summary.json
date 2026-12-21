@@ -1,0 +1,8 @@
+{
+  "total_pass": 8,
+  "total_n": 8,
+  "dup_reads": 4,
+  "invalid_calls": 0,
+  "max_swap_mib": 0.0,
+  "max_pressure": 1
+}
