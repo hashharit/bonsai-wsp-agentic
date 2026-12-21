@@ -52,8 +52,9 @@ Evaluated on Apple M3 Pro (36 GiB unified memory, `llama-prism-b12232-f702476`, 
 | `hyp_b_ternary.py` | Anchor-orthogonal projected ternary `PTQ1_0` trit flips across `blk.{60,61,63}.ffn_down.weight` |
 | `find_sweet_spot.py`, `uncensored_audit.py` | Layer/row refusal energy scan (`blk.27..35` full + `top-64` rows across `blk.36..44`) and 12-prompt compliance audit |
 | `agentic_bench.py`, `eval_ckpt.py`, `eval_ep1.py` | Multi-step SQL / file-patching / ops recovery / planner agent harness and holdout evaluators |
+| `public_bench.py` | Resumable runner for standardized `HumanEval` (`164`), `GSM8K`, and `64K–260K` long-context needle recall |
 | `finalize_agentic.py` | Promotes final GGUF checkpoint and generates cumulative tensor/byte-diff `manifest.json` |
-| `bench/`, `corpus/`, `results/`, `config/` | Benchmark definitions, contrastive WSP corpus metadata, `weights.json` layer groups, and saved summary artifacts |
+| `bench/`, `corpus/`, `results/`, `config/` | Benchmark suites (`agentic_unseen.json`, `public/humaneval.jsonl`, `public/gsm8k_test.jsonl`), WSP corpus, `weights.json`, and summary artifacts |
 
 ---
 
@@ -82,6 +83,11 @@ python3 agentic_bench.py unseen
 
 # 3. Verify byte/tensor provenance against AtomicChat
 python3 finalize_agentic.py
+
+# 4. Run standardized public benchmarks + 64K-260K needle recall (sequential single-model)
+python3 public_bench.py --validate-gold
+python3 public_bench.py --arm atomic --suites humaneval gsm8k needle
+python3 public_bench.py --arm wsp    --suites humaneval gsm8k needle
 ```
 
 ---
