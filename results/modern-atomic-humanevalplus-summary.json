@@ -1,0 +1,10 @@
+{
+  "tag": "atomic",
+  "suite": "humaneval_and_plus",
+  "total": 164,
+  "humaneval_passed": 150,
+  "humaneval_pct": 91.46,
+  "humanevalplus_passed": 143,
+  "humanevalplus_pct": 87.2,
+  "wall_s": 7429.8
+}

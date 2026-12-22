@@ -1,0 +1,10 @@
+{
+  "tag": "wsp",
+  "suite": "humaneval_and_plus",
+  "total": 164,
+  "humaneval_passed": 151,
+  "humaneval_pct": 92.07,
+  "humanevalplus_passed": 143,
+  "humanevalplus_pct": 87.2,
+  "wall_s": 7544.0
+}

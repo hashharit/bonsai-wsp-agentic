@@ -1,0 +1,8 @@
+{
+  "tag": "wsp",
+  "suite": "gsm8k",
+  "passed": 144,
+  "total": 150,
+  "accuracy_pct": 96.0,
+  "wall_s": 2960.0
+}

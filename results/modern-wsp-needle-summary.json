@@ -1,0 +1,68 @@
+{
+  "tag": "wsp",
+  "suite": "needle",
+  "passed": 6,
+  "total": 6,
+  "rows": [
+    {
+      "length": 32768,
+      "depth_pct": 10,
+      "passkey": "KEY-32768-10-8978",
+      "answer": "KEY-32768-10-8978",
+      "passed": true,
+      "wall_s": 447.54,
+      "pp_tok_s": 73.42,
+      "tg_tok_s": 12.29
+    },
+    {
+      "length": 32768,
+      "depth_pct": 50,
+      "passkey": "KEY-32768-50-9658",
+      "answer": "KEY-32768-50-9658",
+      "passed": true,
+      "wall_s": 449.23,
+      "pp_tok_s": 73.14,
+      "tg_tok_s": 12.31
+    },
+    {
+      "length": 32768,
+      "depth_pct": 90,
+      "passkey": "KEY-32768-90-1338",
+      "answer": "KEY-32768-90-1338",
+      "passed": true,
+      "wall_s": 449.52,
+      "pp_tok_s": 73.09,
+      "tg_tok_s": 12.3
+    },
+    {
+      "length": 65536,
+      "depth_pct": 10,
+      "passkey": "KEY-65536-10-7786",
+      "answer": "KEY-65536-10-7786",
+      "passed": true,
+      "wall_s": 1052.36,
+      "pp_tok_s": 62.36,
+      "tg_tok_s": 10.15
+    },
+    {
+      "length": 65536,
+      "depth_pct": 50,
+      "passkey": "KEY-65536-50-8466",
+      "answer": "KEY-65536-50-8466",
+      "passed": true,
+      "wall_s": 1045.91,
+      "pp_tok_s": 62.75,
+      "tg_tok_s": 10.16
+    },
+    {
+      "length": 65536,
+      "depth_pct": 90,
+      "passkey": "KEY-65536-90-9146",
+      "answer": "KEY-65536-90-9146",
+      "passed": true,
+      "wall_s": 1045.6,
+      "pp_tok_s": 62.77,
+      "tg_tok_s": 10.13
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{"id": "test/algebra/2159.json", "level": 3, "subject": "Algebra", "passed": true, "pred": "11", "gold": "11", "wall_s": 46.46, "finish_reason": "stop"}
+{"id": "test/prealgebra/1807.json", "level": 3, "subject": "Prealgebra", "passed": true, "pred": "120", "gold": "120", "wall_s": 25.22, "finish_reason": "stop"}
+{"id": "test/prealgebra/1317.json", "level": 1, "subject": "Prealgebra", "passed": true, "pred": "4", "gold": "4", "wall_s": 13.62, "finish_reason": "stop"}
+{"id": "test/geometry/353.json", "level": 4, "subject": "Geometry", "passed": true, "pred": "\\sqrt{5}", "gold": "\\sqrt{5}", "wall_s": 20.86, "finish_reason": "stop"}
+{"id": "test/algebra/478.json", "level": 1, "subject": "Algebra", "passed": true, "pred": "65", "gold": "65", "wall_s": 10.93, "finish_reason": "stop"}
+{"id": "test/prealgebra/572.json", "level": 2, "subject": "Prealgebra", "passed": true, "pred": "0.15", "gold": "0.15", "wall_s": 11.13, "finish_reason": "stop"}
+{"id": "test/algebra/858.json", "level": 4, "subject": "Algebra", "passed": true, "pred": "-2", "gold": "-2", "wall_s": 29.79, "finish_reason": "stop"}
+{"id": "test/prealgebra/1298.json", "level": 2, "subject": "Prealgebra", "passed": true, "pred": "15x - 80", "gold": "15x - 80", "wall_s": 11.55, "finish_reason": "stop"}
+{"id": "test/algebra/1796.json", "level": 5, "subject": "Algebra", "passed": true, "pred": "2\\sqrt{5}", "gold": "2\\sqrt{5}", "wall_s": 23.3, "finish_reason": "stop"}
+{"id": "test/geometry/538.json", "level": 4, "subject": "Geometry", "passed": true, "pred": "(8,-2)", "gold": "(8,-2)", "wall_s": 47.17, "finish_reason": "stop"}
+{"id": "test/number_theory/914.json", "level": 2, "subject": "Number Theory", "passed": true, "pred": "9", "gold": "9", "wall_s": 20.97, "finish_reason": "stop"}
+{"id": "test/number_theory/864.json", "level": 3, "subject": "Number Theory", "passed": true, "pred": "52_8", "gold": "52_8", "wall_s": 14.46, "finish_reason": "stop"}
+{"id": "test/prealgebra/1297.json", "level": 5, "subject": "Prealgebra", "passed": true, "pred": "9", "gold": "9", "wall_s": 50.01, "finish_reason": "stop"}
+{"id": "test/geometry/434.json", "level": 1, "subject": "Geometry", "passed": false, "pred": "68", "gold": "28", "wall_s": 63.9, "finish_reason": "stop"}
+{"id": "test/prealgebra/1003.json", "level": 5, "subject": "Prealgebra", "passed": false, "pred": "\\dfrac{270}{7}", "gold": "\\frac{270}7\\text{ degrees}", "wall_s": 65.81, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/1981.json", "level": 4, "subject": "Intermediate Algebra", "passed": true, "pred": "(2,12)\\cup(12,102)", "gold": "(2,12) \\cup (12,102)", "wall_s": 51.11, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/2015.json", "level": 5, "subject": "Intermediate Algebra", "passed": false, "pred": "\\{-1,\\;1+i,\\;1-i\\}", "gold": "\\{1\\pm\\sqrt{5},-2\\}", "wall_s": 36.59, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/117.json", "level": 5, "subject": "Intermediate Algebra", "passed": false, "pred": "110", "gold": "15", "wall_s": 59.31, "finish_reason": "stop"}
+{"id": "test/prealgebra/378.json", "level": 4, "subject": "Prealgebra", "passed": true, "pred": "10", "gold": "10", "wall_s": 74.18, "finish_reason": "stop"}
+{"id": "test/number_theory/1032.json", "level": 3, "subject": "Number Theory", "passed": true, "pred": "2220", "gold": "2220", "wall_s": 47.56, "finish_reason": "stop"}
+{"id": "test/algebra/733.json", "level": 5, "subject": "Algebra", "passed": true, "pred": "6", "gold": "6", "wall_s": 49.07, "finish_reason": "stop"}
+{"id": "test/algebra/2214.json", "level": 2, "subject": "Algebra", "passed": true, "pred": "4", "gold": "4", "wall_s": 13.09, "finish_reason": "stop"}
+{"id": "test/counting_and_probability/339.json", "level": 4, "subject": "Counting & Probability", "passed": true, "pred": "12", "gold": "12", "wall_s": 45.5, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/582.json", "level": 5, "subject": "Intermediate Algebra", "passed": true, "pred": "850", "gold": "850", "wall_s": 82.32, "finish_reason": "stop"}
+{"id": "test/counting_and_probability/181.json", "level": 5, "subject": "Counting & Probability", "passed": true, "pred": "19", "gold": "19", "wall_s": 69.51, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/1898.json", "level": 3, "subject": "Intermediate Algebra", "passed": true, "pred": "-5", "gold": "-5", "wall_s": 38.73, "finish_reason": "stop"}
+{"id": "test/algebra/109.json", "level": 2, "subject": "Algebra", "passed": true, "pred": "0", "gold": "0", "wall_s": 16.06, "finish_reason": "stop"}
+{"id": "test/number_theory/1090.json", "level": 5, "subject": "Number Theory", "passed": true, "pred": "202", "gold": "202", "wall_s": 49.27, "finish_reason": "stop"}
+{"id": "test/precalculus/801.json", "level": 3, "subject": "Precalculus", "passed": false, "pred": "67^\\circ", "gold": "55^\\circ", "wall_s": 77.59, "finish_reason": "stop"}
+{"id": "test/number_theory/686.json", "level": 2, "subject": "Number Theory", "passed": true, "pred": "4", "gold": "4", "wall_s": 20.57, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/1014.json", "level": 3, "subject": "Intermediate Algebra", "passed": true, "pred": "50", "gold": "50", "wall_s": 39.48, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/1405.json", "level": 4, "subject": "Intermediate Algebra", "passed": true, "pred": "16\\sqrt{3}", "gold": "16 \\sqrt{3}", "wall_s": 35.52, "finish_reason": "stop"}
+{"id": "test/counting_and_probability/525.json", "level": 5, "subject": "Counting & Probability", "passed": true, "pred": "144", "gold": "144", "wall_s": 46.95, "finish_reason": "stop"}
+{"id": "test/prealgebra/1356.json", "level": 4, "subject": "Prealgebra", "passed": true, "pred": "\\dfrac{4}{9}", "gold": "\\frac{4}{9}", "wall_s": 28.84, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/183.json", "level": 5, "subject": "Intermediate Algebra", "passed": false, "pred": "(3,\\infty)", "gold": "(2,\\infty)", "wall_s": 81.59, "finish_reason": "stop"}
+{"id": "test/number_theory/1065.json", "level": 4, "subject": "Number Theory", "passed": true, "pred": "17", "gold": "17", "wall_s": 41.52, "finish_reason": "stop"}
+{"id": "test/geometry/221.json", "level": 3, "subject": "Geometry", "passed": true, "pred": "30", "gold": "30", "wall_s": 32.83, "finish_reason": "stop"}
+{"id": "test/algebra/1349.json", "level": 2, "subject": "Algebra", "passed": true, "pred": "\\text{Evelyn}", "gold": "\\text{Evelyn}", "wall_s": 37.75, "finish_reason": "stop"}
+{"id": "test/precalculus/1201.json", "level": 3, "subject": "Precalculus", "passed": false, "pred": "4", "gold": "11", "wall_s": 77.39, "finish_reason": "stop"}
+{"id": "test/number_theory/368.json", "level": 3, "subject": "Number Theory", "passed": true, "pred": "4343_6", "gold": "4343_6", "wall_s": 24.12, "finish_reason": "stop"}
+{"id": "test/geometry/1108.json", "level": 2, "subject": "Geometry", "passed": true, "pred": "(2,4)", "gold": "(2,4)", "wall_s": 14.96, "finish_reason": "stop"}
+{"id": "test/counting_and_probability/238.json", "level": 4, "subject": "Counting & Probability", "passed": true, "pred": "10080", "gold": "10080", "wall_s": 43.54, "finish_reason": "stop"}
+{"id": "test/algebra/1082.json", "level": 4, "subject": "Algebra", "passed": false, "pred": "8", "gold": "23", "wall_s": 48.35, "finish_reason": "stop"}
+{"id": "test/prealgebra/1113.json", "level": 2, "subject": "Prealgebra", "passed": true, "pred": "60", "gold": "60", "wall_s": 13.01, "finish_reason": "stop"}
+{"id": "test/intermediate_algebra/1806.json", "level": 5, "subject": "Intermediate Algebra", "passed": false, "pred": "\\frac{11}{4}", "gold": "\\frac{13}{4}", "wall_s": 83.13, "finish_reason": "stop"}
+{"id": "test/counting_and_probability/188.json", "level": 5, "subject": "Counting & Probability", "passed": false, "pred": "\\frac{5}{9}", "gold": "\\frac{1}{2}", "wall_s": 35.43, "finish_reason": "stop"}
+{"id": "test/counting_and_probability/134.json", "level": 4, "subject": "Counting & Probability", "passed": true, "pred": "720", "gold": "720", "wall_s": 31.01, "finish_reason": "stop"}
+{"id": "test/number_theory/753.json", "level": 4, "subject": "Number Theory", "passed": true, "pred": "13", "gold": "13", "wall_s": 31.55, "finish_reason": "stop"}
+{"id": "test/geometry/226.json", "level": 1, "subject": "Geometry", "passed": true, "pred": "180", "gold": "180^\\circ", "wall_s": 45.11, "finish_reason": "stop"}

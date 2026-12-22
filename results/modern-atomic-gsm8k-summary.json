@@ -1,0 +1,8 @@
+{
+  "tag": "atomic",
+  "suite": "gsm8k",
+  "passed": 145,
+  "total": 150,
+  "accuracy_pct": 96.67,
+  "wall_s": 3010.9
+}

@@ -37,6 +37,19 @@ Evaluated on Apple M3 Pro (36 GiB unified memory, `llama-prism-b12232-f702476`, 
 | **Direct Uncensored Audit (`12` prompts)** | `12 / 12` | Refuses | **`12 / 12`** | Parity (`0` refusals) |
 | **`inst_24` / `mmlu_96` (`nll`)** | `19/24`, `62/96` | `19/24`, `61/96` | **`20/24`, `64/96` (`0.8645`)** | **`+1`, `+2`** |
 
+### Standardized Public Benchmarks & Long-Context Needle (`modern_bench.py`, `max_pressure=1`, `0.0 MiB` swap)
+
+| Public Suite | `Untouched AtomicChat` | **`WSP-Agentic` (Final)** | Delta / Notes |
+| :--- | :---: | :---: | :--- |
+| **`HumanEval` (`164` full)** | `150 / 164` (`91.46%`) | **`151 / 164` (`92.07%`)** | **`+0.61 pts`** (`2` wsp-only / `1` atom-only) |
+| **`HumanEval+` (`164` full EvalPlus)** | `143 / 164` (`87.20%`) | **`143 / 164` (`87.20%`)** | Parity (`3` / `3`) |
+| **`IFEval-EN Strict` (`100` prompts)** | `72 / 100` (`72.0%`), inst `133/164` | **`74 / 100` (`74.0%`)**, inst `133/164` | **`+2.0 pts` prompt strict** (`8` / `6`) |
+| **`GSM8K` (`150` seeded)** | `145 / 150` (`96.67%`) | `144 / 150` (`96.00%`) | `-0.67 pts` tie (`1` / `2`) |
+| **`MATH-500` (`49` stratified L1–L5)*** | `40 / 49` (`81.63%`, `L5 7/13`, `2` unboxed) | **`40 / 49` (`81.63%`, `L5 8/13`, `0` unboxed)** | Parity (**`-143s` faster**) |
+| **`Needle` `32K` & `64K` (`10/50/90%`)** | `6 / 6` (`100%`) | **`6 / 6` (`100%`)** | Parity (`73.1–73.4` / `62.4–62.8 tok/s`) |
+
+*\*Raw script regex scored both `39/49` before stripping trailing `\text{ degrees}` on `test/prealgebra/1003.json`.*
+
 ---
 
 ## Repository Map

@@ -1,0 +1,11 @@
+{
+  "tag": "atomic",
+  "suite": "ifeval_en_strict",
+  "total_prompts": 100,
+  "prompt_strict_passed": 72,
+  "prompt_strict_pct": 72.0,
+  "inst_strict_passed": 133,
+  "inst_strict_total": 164,
+  "inst_strict_pct": 81.1,
+  "wall_s": 5559.5
+}

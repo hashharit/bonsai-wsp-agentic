@@ -1,0 +1,100 @@
+{"id": "279", "prompt_pass": false, "inst_passed": 2, "inst_total": 3, "rules": [["change_case:english_lowercase", true], ["keywords:letter_frequency", false], ["detectable_format:title", true]], "wall_s": 35.57, "finish_reason": "stop"}
+{"id": "1305", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["detectable_content:postscript", true], ["detectable_format:number_bullet_lists", true]], "wall_s": 14.6, "finish_reason": "stop"}
+{"id": "1082", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["length_constraints:number_paragraphs", true]], "wall_s": 59.03, "finish_reason": "stop"}
+{"id": "3069", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["detectable_format:number_bullet_lists", true], ["change_case:english_lowercase", true], ["detectable_content:postscript", true]], "wall_s": 41.81, "finish_reason": "stop"}
+{"id": "1781", "prompt_pass": false, "inst_passed": 0, "inst_total": 2, "rules": [["length_constraints:number_words", false], ["change_case:english_lowercase", false]], "wall_s": 83.28, "finish_reason": "length"}
+{"id": "1670", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["startend:quotation", true], ["length_constraints:number_paragraphs", true], ["change_case:capital_word_frequency", true]], "wall_s": 60.15, "finish_reason": "stop"}
+{"id": "164", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["length_constraints:number_words", false]], "wall_s": 58.93, "finish_reason": "stop"}
+{"id": "1379", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["detectable_format:number_highlighted_sections", true], ["keywords:frequency", true], ["keywords:existence", true]], "wall_s": 38.04, "finish_reason": "stop"}
+{"id": "3048", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["startend:end_checker", true]], "wall_s": 63.17, "finish_reason": "stop"}
+{"id": "1281", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["combination:repeat_prompt", true], ["keywords:existence", true]], "wall_s": 43.13, "finish_reason": "stop"}
+{"id": "2870", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["change_case:capital_word_frequency", true]], "wall_s": 59.44, "finish_reason": "stop"}
+{"id": "3754", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:constrained_response", true]], "wall_s": 34.69, "finish_reason": "stop"}
+{"id": "3484", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["combination:repeat_prompt", false]], "wall_s": 83.23, "finish_reason": "length"}
+{"id": "251", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["keywords:letter_frequency", false]], "wall_s": 43.69, "finish_reason": "stop"}
+{"id": "1246", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["detectable_content:postscript", false]], "wall_s": 40.99, "finish_reason": "stop"}
+{"id": "2637", "prompt_pass": false, "inst_passed": 1, "inst_total": 2, "rules": [["detectable_format:multiple_sections", false], ["length_constraints:number_sentences", true]], "wall_s": 83.23, "finish_reason": "length"}
+{"id": "2230", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["punctuation:no_comma", true], ["detectable_format:number_highlighted_sections", true]], "wall_s": 29.81, "finish_reason": "stop"}
+{"id": "1098", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["combination:two_responses", true]], "wall_s": 7.71, "finish_reason": "stop"}
+{"id": "1094", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:json_format", true]], "wall_s": 47.1, "finish_reason": "stop"}
+{"id": "1258", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["length_constraints:number_words", true]], "wall_s": 83.36, "finish_reason": "length"}
+{"id": "1629", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["keywords:forbidden_words", true]], "wall_s": 18.56, "finish_reason": "stop"}
+{"id": "1653", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["change_case:capital_word_frequency", true], ["length_constraints:number_sentences", true]], "wall_s": 46.3, "finish_reason": "stop"}
+{"id": "24", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["change_case:english_capital", false]], "wall_s": 53.45, "finish_reason": "stop"}
+{"id": "2677", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["startend:end_checker", false]], "wall_s": 83.25, "finish_reason": "length"}
+{"id": "1087", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["change_case:english_lowercase", true]], "wall_s": 83.27, "finish_reason": "length"}
+{"id": "2567", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["keywords:existence", true]], "wall_s": 68.39, "finish_reason": "stop"}
+{"id": "1580", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["keywords:forbidden_words", true]], "wall_s": 60.71, "finish_reason": "stop"}
+{"id": "296", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["keywords:frequency", true], ["change_case:english_lowercase", true], ["length_constraints:number_words", true]], "wall_s": 44.27, "finish_reason": "stop"}
+{"id": "281", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["startend:quotation", true]], "wall_s": 18.99, "finish_reason": "stop"}
+{"id": "2921", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["length_constraints:number_paragraphs", true]], "wall_s": 15.19, "finish_reason": "stop"}
+{"id": "3732", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["keywords:existence", true]], "wall_s": 83.31, "finish_reason": "length"}
+{"id": "2216", "prompt_pass": false, "inst_passed": 2, "inst_total": 3, "rules": [["change_case:english_lowercase", true], ["punctuation:no_comma", true], ["detectable_content:postscript", false]], "wall_s": 83.71, "finish_reason": "length"}
+{"id": "163", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["startend:quotation", true], ["keywords:letter_frequency", true]], "wall_s": 43.49, "finish_reason": "stop"}
+{"id": "2275", "prompt_pass": false, "inst_passed": 2, "inst_total": 3, "rules": [["change_case:capital_word_frequency", false], ["punctuation:no_comma", true], ["keywords:frequency", true]], "wall_s": 79.29, "finish_reason": "stop"}
+{"id": "2628", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_content:postscript", true]], "wall_s": 51.18, "finish_reason": "stop"}
+{"id": "1793", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["combination:two_responses", true], ["length_constraints:number_words", true]], "wall_s": 51.93, "finish_reason": "stop"}
+{"id": "3287", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["combination:two_responses", true], ["length_constraints:number_words", true]], "wall_s": 79.0, "finish_reason": "stop"}
+{"id": "3429", "prompt_pass": false, "inst_passed": 0, "inst_total": 2, "rules": [["detectable_format:multiple_sections", false], ["length_constraints:number_sentences", false]], "wall_s": 83.68, "finish_reason": "length"}
+{"id": "1012", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["combination:repeat_prompt", true], ["detectable_format:title", true]], "wall_s": 36.1, "finish_reason": "stop"}
+{"id": "3109", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["keywords:frequency", true]], "wall_s": 48.32, "finish_reason": "stop"}
+{"id": "3280", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_content:number_placeholders", true]], "wall_s": 45.41, "finish_reason": "stop"}
+{"id": "1446", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["startend:end_checker", true]], "wall_s": 66.71, "finish_reason": "stop"}
+{"id": "2918", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["combination:two_responses", true]], "wall_s": 66.9, "finish_reason": "stop"}
+{"id": "3718", "prompt_pass": false, "inst_passed": 2, "inst_total": 3, "rules": [["detectable_format:title", true], ["combination:repeat_prompt", true], ["punctuation:no_comma", false]], "wall_s": 76.13, "finish_reason": "stop"}
+{"id": "1964", "prompt_pass": false, "inst_passed": 0, "inst_total": 2, "rules": [["keywords:letter_frequency", false], ["length_constraints:number_words", false]], "wall_s": 43.69, "finish_reason": "stop"}
+{"id": "3606", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:title", true]], "wall_s": 45.3, "finish_reason": "stop"}
+{"id": "143", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["length_constraints:number_paragraphs", true], ["detectable_content:postscript", true]], "wall_s": 30.54, "finish_reason": "stop"}
+{"id": "1627", "prompt_pass": false, "inst_passed": 2, "inst_total": 3, "rules": [["combination:repeat_prompt", true], ["detectable_format:title", true], ["punctuation:no_comma", false]], "wall_s": 63.79, "finish_reason": "stop"}
+{"id": "3126", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_content:number_placeholders", true]], "wall_s": 82.94, "finish_reason": "length"}
+{"id": "1944", "prompt_pass": false, "inst_passed": 0, "inst_total": 2, "rules": [["punctuation:no_comma", false], ["combination:repeat_prompt", false]], "wall_s": 76.8, "finish_reason": "stop"}
+{"id": "3748", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["combination:two_responses", true], ["keywords:existence", true]], "wall_s": 37.68, "finish_reason": "stop"}
+{"id": "3709", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["startend:quotation", true], ["keywords:forbidden_words", true]], "wall_s": 45.11, "finish_reason": "stop"}
+{"id": "209", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["length_constraints:number_words", true]], "wall_s": 77.38, "finish_reason": "stop"}
+{"id": "1265", "prompt_pass": false, "inst_passed": 1, "inst_total": 2, "rules": [["keywords:existence", true], ["length_constraints:number_sentences", false]], "wall_s": 83.27, "finish_reason": "length"}
+{"id": "2023", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["detectable_format:multiple_sections", false]], "wall_s": 83.25, "finish_reason": "length"}
+{"id": "3376", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["keywords:existence", true], ["punctuation:no_comma", true]], "wall_s": 28.59, "finish_reason": "stop"}
+{"id": "1980", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["length_constraints:number_words", true], ["detectable_format:number_bullet_lists", true], ["detectable_content:postscript", true]], "wall_s": 69.42, "finish_reason": "stop"}
+{"id": "2683", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["combination:two_responses", true], ["detectable_format:title", true], ["keywords:existence", true]], "wall_s": 55.89, "finish_reason": "stop"}
+{"id": "1746", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["combination:two_responses", true]], "wall_s": 83.29, "finish_reason": "length"}
+{"id": "3281", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["combination:two_responses", true], ["punctuation:no_comma", true]], "wall_s": 68.3, "finish_reason": "stop"}
+{"id": "1130", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["keywords:letter_frequency", false]], "wall_s": 51.68, "finish_reason": "stop"}
+{"id": "301", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["keywords:forbidden_words", true]], "wall_s": 57.29, "finish_reason": "stop"}
+{"id": "2311", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["punctuation:no_comma", true]], "wall_s": 48.36, "finish_reason": "stop"}
+{"id": "2475", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["startend:end_checker", true]], "wall_s": 44.55, "finish_reason": "stop"}
+{"id": "1342", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["keywords:frequency", true], ["detectable_format:number_highlighted_sections", true], ["length_constraints:number_paragraphs", true]], "wall_s": 65.45, "finish_reason": "stop"}
+{"id": "2084", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["keywords:frequency", true], ["keywords:forbidden_words", true]], "wall_s": 57.29, "finish_reason": "stop"}
+{"id": "1233", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["startend:end_checker", true], ["keywords:frequency", true]], "wall_s": 42.74, "finish_reason": "stop"}
+{"id": "2531", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["change_case:english_lowercase", true]], "wall_s": 39.04, "finish_reason": "stop"}
+{"id": "1837", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["length_constraints:number_sentences", true], ["length_constraints:number_sentences", true]], "wall_s": 58.56, "finish_reason": "stop"}
+{"id": "334", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["startend:quotation", true], ["detectable_format:number_bullet_lists", true]], "wall_s": 34.18, "finish_reason": "stop"}
+{"id": "2765", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["change_case:english_lowercase", true], ["detectable_content:number_placeholders", true]], "wall_s": 71.8, "finish_reason": "stop"}
+{"id": "2739", "prompt_pass": false, "inst_passed": 1, "inst_total": 2, "rules": [["combination:repeat_prompt", true], ["punctuation:no_comma", false]], "wall_s": 42.67, "finish_reason": "stop"}
+{"id": "2034", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["keywords:forbidden_words", true]], "wall_s": 43.77, "finish_reason": "stop"}
+{"id": "260", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["keywords:existence", true], ["length_constraints:number_words", true]], "wall_s": 36.73, "finish_reason": "stop"}
+{"id": "1561", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["combination:repeat_prompt", true], ["detectable_format:title", true]], "wall_s": 52.21, "finish_reason": "stop"}
+{"id": "2925", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:multiple_sections", true]], "wall_s": 43.22, "finish_reason": "stop"}
+{"id": "1216", "prompt_pass": false, "inst_passed": 0, "inst_total": 2, "rules": [["startend:quotation", false], ["length_constraints:number_words", false]], "wall_s": 83.25, "finish_reason": "length"}
+{"id": "1131", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:multiple_sections", true]], "wall_s": 65.9, "finish_reason": "stop"}
+{"id": "2829", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["startend:quotation", true]], "wall_s": 39.04, "finish_reason": "stop"}
+{"id": "1644", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:number_highlighted_sections", true]], "wall_s": 51.12, "finish_reason": "stop"}
+{"id": "3186", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["change_case:english_capital", true]], "wall_s": 83.31, "finish_reason": "length"}
+{"id": "1825", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["punctuation:no_comma", true], ["detectable_content:postscript", true], ["keywords:existence", true]], "wall_s": 52.2, "finish_reason": "stop"}
+{"id": "3425", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["length_constraints:number_words", false]], "wall_s": 83.26, "finish_reason": "length"}
+{"id": "3697", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:title", true]], "wall_s": 83.32, "finish_reason": "length"}
+{"id": "127", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["keywords:forbidden_words", true], ["keywords:frequency", true]], "wall_s": 78.47, "finish_reason": "stop"}
+{"id": "349", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["detectable_format:number_highlighted_sections", true], ["length_constraints:number_words", true]], "wall_s": 33.39, "finish_reason": "stop"}
+{"id": "3538", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["keywords:frequency", true], ["length_constraints:number_words", true]], "wall_s": 83.3, "finish_reason": "length"}
+{"id": "2303", "prompt_pass": false, "inst_passed": 1, "inst_total": 2, "rules": [["startend:quotation", true], ["length_constraints:number_sentences", false]], "wall_s": 64.56, "finish_reason": "stop"}
+{"id": "2785", "prompt_pass": false, "inst_passed": 1, "inst_total": 2, "rules": [["detectable_format:number_highlighted_sections", true], ["detectable_content:number_placeholders", false]], "wall_s": 70.89, "finish_reason": "stop"}
+{"id": "2035", "prompt_pass": true, "inst_passed": 3, "inst_total": 3, "rules": [["detectable_format:number_highlighted_sections", true], ["startend:quotation", true], ["length_constraints:number_sentences", true]], "wall_s": 39.13, "finish_reason": "stop"}
+{"id": "1476", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["keywords:forbidden_words", true], ["length_constraints:number_sentences", true]], "wall_s": 33.75, "finish_reason": "stop"}
+{"id": "2069", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["length_constraints:number_words", true], ["length_constraints:number_words", true]], "wall_s": 43.85, "finish_reason": "stop"}
+{"id": "2015", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["startend:quotation", true]], "wall_s": 22.5, "finish_reason": "stop"}
+{"id": "1609", "prompt_pass": true, "inst_passed": 2, "inst_total": 2, "rules": [["length_constraints:nth_paragraph_first_word", true], ["startend:quotation", true]], "wall_s": 55.1, "finish_reason": "stop"}
+{"id": "2857", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["detectable_format:json_format", false]], "wall_s": 83.29, "finish_reason": "length"}
+{"id": "1759", "prompt_pass": false, "inst_passed": 0, "inst_total": 1, "rules": [["detectable_content:postscript", false]], "wall_s": 82.96, "finish_reason": "length"}
+{"id": "3629", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:number_highlighted_sections", true]], "wall_s": 76.83, "finish_reason": "stop"}
+{"id": "2880", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["length_constraints:nth_paragraph_first_word", true]], "wall_s": 59.66, "finish_reason": "stop"}
+{"id": "2807", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["detectable_format:title", true]], "wall_s": 50.46, "finish_reason": "stop"}
+{"id": "1217", "prompt_pass": true, "inst_passed": 1, "inst_total": 1, "rules": [["length_constraints:number_words", true]], "wall_s": 44.82, "finish_reason": "stop"}

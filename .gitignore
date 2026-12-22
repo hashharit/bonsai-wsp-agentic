@@ -2,6 +2,7 @@
 *.bin
 *.f32
 results/*.tsv
+bench/public/humanevalplus.jsonl
 probes/
 logs/
 candidates/
